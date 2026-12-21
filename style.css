@@ -1,4 +1,8 @@
 html {
-  color: blue;
+  color: black;
   font-family: Verdana;
+}
+
+html {
+  background-image: url('icy.png');
 }
